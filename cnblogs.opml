@@ -8,7 +8,7 @@
 		<outline type="rss" title="Liam's Notes" xmlUrl="https://blog.naaln.com/atom.xml"></outline>
         <outline type="rss" title="Yu 的赛博工位" xmlUrl="https://yudesk.dev/blog/rss.xml"></outline>
 		<outline type="rss" title="Tevin Zhang" xmlUrl="https://tevinzhang.com/zh/feed.xml"></outline>
-		<outline type="rss" title="肘子的 Swift 记事本" xmlUrl="https://fatbobman.com/zh/rss.xml"></outline>
+		<outline type="rss" title="肘子" xmlUrl="https://fatbobman.com/zh/rss.xml"></outline>
 		<outline type="rss" title="一派胡言" xmlUrl="https://dantezy.xyz/rss.xml"></outline>
 		<outline type="rss" title="SkyWT" xmlUrl="https://skywt.cn/rss.xml"></outline>
 		<outline type="rss" title="虹线" xmlUrl="https://1q43.blog/feed"></outline>
@@ -18,15 +18,15 @@
 		<outline type="rss" title="安擎" xmlUrl="https://angine.tech/atom.xml"></outline>
 		<outline type="rss" title="透明创业实验" xmlUrl="https://blog.t9t.io/atom.xml"></outline>
 		<outline type="rss" title="阮一峰的网络日志" xmlUrl="http://feeds.feedburner.com/ruanyifeng"></outline>
-		<outline type="rss" title="酷 壳 – CoolShell" xmlUrl="http://coolshell.cn/feed"></outline>
+		<outline type="rss" title="酷 壳" xmlUrl="http://coolshell.cn/feed"></outline>
 		<outline type="rss" title="张鑫旭" xmlUrl="http://www.zhangxinxu.com/wordpress/?feed=rss2"></outline>
 		<outline type="rss" title="蚊子前端博客" xmlUrl="https://www.xiabingbao.com/atom.xml"></outline>
-		<outline type="rss" title="MacTalk-池建强的随想录" xmlUrl="http://macshuo.com/?feed=rss2"></outline>
+		<outline type="rss" title="MacTalk" xmlUrl="http://macshuo.com/?feed=rss2"></outline>
 		<outline type="rss" title="ShrekShao" xmlUrl="http://shrekshao.github.io/feed.xml"></outline>
 		<outline type="rss" title="云风的 BLOG" xmlUrl="http://blog.codingnow.com/atom.xml"></outline>
 		<outline type="rss" title="Reorx's Forge" xmlUrl="https://reorx.com/feed.xml"></outline>
 		<outline type="rss" title="ZDDHUB 的博客" xmlUrl="https://zddhub.com/feed"></outline>
-		<outline type="rss" title="全栈应用开发:精益实践" xmlUrl="https://www.phodal.com/blog/feeds/rss/"></outline>
+		<outline type="rss" title="全栈应用开发" xmlUrl="https://www.phodal.com/blog/feeds/rss/"></outline>
 		<outline type="rss" title="罗磊的独立博客" xmlUrl="http://luolei.org/feed/"></outline>
 		<outline type="rss" title="阁子" xmlUrl="https://dfine.tech/atom.xml"></outline>
 		<outline type="rss" title="代码家" xmlUrl="https://daimajia.com/feed"></outline>
@@ -50,7 +50,7 @@
 		<outline type="rss" title="iTimothy" xmlUrl="https://xiaozhou.net/atom.xml"></outline>
 		<outline type="rss" title="搞笑談軟工" xmlUrl="http://teddy-chen-tw.blogspot.com/feeds/posts/default"></outline>
 		<outline type="rss" title="The Will Will Web" xmlUrl="https://feeds.feedburner.com/TheWillWillWeb"></outline>
-		<outline type="rss" title="小胡子哥的个人网站" xmlUrl="http://www.barretlee.com/rss2.xml"></outline>
+		<outline type="rss" title="小胡子哥" xmlUrl="http://www.barretlee.com/rss2.xml"></outline>
 		<outline type="rss" title="晚晴幽草轩" xmlUrl="https://www.jeffjade.com/atom.xml"></outline>
 		<outline type="rss" title="HelloDog" xmlUrl="https://wsgzao.github.io/atom.xml"></outline>
 		<outline type="rss" title="水星投资理财" xmlUrl="http://mercurychong.blogspot.com/feeds/posts/default"></outline>
@@ -65,7 +65,7 @@
 		<outline type="rss" title="GeekPlux" xmlUrl="https://geekplux.com/atom.xml"></outline>
 		<outline type="rss" title="王子亭的博客" xmlUrl="https://jysperm.me/atom.xml"></outline>
 		<outline type="rss" title="扯氮集" xmlUrl="http://weiwuhui.com/feed"></outline>
-		<outline type="rss" title="Aiur · Zellux 的博客" xmlUrl="https://blog.yxwang.me/index.xml"></outline>
+		<outline type="rss" title="Aiur · Zellux" xmlUrl="https://blog.yxwang.me/index.xml"></outline>
 		<outline type="rss" title="硕鼠的博客站" xmlUrl="http://lukefan.com/?feed=rss2"></outline>
 		<outline type="rss" title="小猿大圣" xmlUrl="https://hufangyun.com/atom.xml"></outline>
 		<outline type="rss" title="囧克斯 勾三股四" xmlUrl="https://jiongks.name/atom.xml"></outline>
@@ -79,7 +79,7 @@
 		<outline type="rss" title="鸟窝" xmlUrl="https://colobu.com/atom.xml"></outline>
 		<outline type="rss" title="Nic Lin's Blog" xmlUrl="https://blog.niclin.tw/index.xml"></outline>
 		<outline type="rss" title="limboy's HQ" xmlUrl="http://feeds.feedburner.com/lzyy"></outline>
-		<outline type="rss" title="sunnyxx 的技术博客" xmlUrl="http://blog.sunnyxx.com/atom.xml"></outline>
+		<outline type="rss" title="sunnyxx" xmlUrl="http://blog.sunnyxx.com/atom.xml"></outline>
 		<outline type="rss" title="Kevin Blog" xmlUrl="https://blog.kevinzhow.com/feed.xml"></outline>
 		<outline type="rss" title="bang's blog" xmlUrl="http://blog.cnbang.net/feed/"></outline>
 		<outline type="rss" title="I'm TualatriX" xmlUrl="http://feeds.feedburner.com/tualatrix"></outline>
@@ -87,7 +87,7 @@
 		<outline type="rss" title="夜行人" xmlUrl="https://wwj718.github.io/index.xml"></outline>
 		<outline type="rss" title="Est's Blog" xmlUrl="http://feeds.feedburner.com/initiative"></outline>
 		<outline type="rss" title="kok 的笔记本" xmlUrl="https://wocai.de/index.xml/"></outline>
-		<outline type="rss" title="Qt 进阶之路-涛哥的博客" xmlUrl="https://jaredtao.github.io/atom.xml"></outline>
+		<outline type="rss" title="Qt 进阶之路" xmlUrl="https://jaredtao.github.io/atom.xml"></outline>
 		<outline type="rss" title="ISLAND" xmlUrl="https://youngxhui.top/index.xml"></outline>
 		<outline type="rss" title="贺叶霜的树" xmlUrl="https://blog.heysh.xyz/feed.xml"></outline>
 		<outline type="rss" title="Mohuishou's Blog" xmlUrl="https://lailin.xyz/atom.xml"></outline>
@@ -107,7 +107,7 @@
 		<outline type="rss" title="Kuricat's Blog" xmlUrl="https://kuricat.com/rss"></outline>
 		<outline type="rss" title="Howard Cheung" xmlUrl="https://h-cheung.gitlab.io/index.xml"></outline>
 		<outline type="rss" title="庭说" xmlUrl="https://tingtalk.me/atom.xml"></outline>
-		<outline type="rss" title="遥行 Gofurther 技术&amp;ML&amp;BC 博客" xmlUrl="https://charlesliuyx.github.io/atom.xml"></outline>
+		<outline type="rss" title="遥行 Gofurther" xmlUrl="https://charlesliuyx.github.io/atom.xml"></outline>
 		<outline type="rss" title="见字如面" xmlUrl="https://hiwannz.com/feed"></outline>
 		<outline type="rss" title="把酒诗代码" xmlUrl="https://102no.com/atom.xml"></outline>
 		<outline type="rss" title="NotJustCode" xmlUrl="https://mebtte.com/rss.xml"></outline>
@@ -124,7 +124,7 @@
 		<outline type="rss" title="初等記憶體" xmlUrl="https://axionl.me/index.xml"></outline>
 		<outline type="rss" title="五分钟学算法" xmlUrl="https://www.cxyxiaowu.com/feed"></outline>
 		<outline type="rss" title="爱写代码的小书童" xmlUrl="https://zofun.github.io/atom.xml"></outline>
-		<outline type="rss" title="逐鹿 IT-猛猛如玉" xmlUrl="https://amonxu.com/atom.xml"></outline>
+		<outline type="rss" title="逐鹿 IT" xmlUrl="https://amonxu.com/atom.xml"></outline>
 		<outline type="rss" title="Xiaoi's Blog" xmlUrl="https://blog.xiaoi.me/feed.xml"></outline>
 		<outline type="rss" title="范叶亮的博客" xmlUrl="https://leovan.me/cn/index.xml"></outline>
 		<outline type="rss" title="自由人的 BLOG" xmlUrl="https://ifttl.com/index.xml"></outline>
@@ -214,7 +214,7 @@
 		<outline type="rss" title="掘墓人的小铲子" xmlUrl="https://juemuren4449.com/atom.xml"></outline>
 		<outline type="rss" title="Hwchiu Learning Note" xmlUrl="https://hwchiu.com/atom.xml"></outline>
 		<outline type="rss" title="JieJiSS' Blog" xmlUrl="https://blog.jiejiss.com/atom.xml"></outline>
-		<outline type="rss" title="the wandering potato 出遊的土豆" xmlUrl="https://thewanderingpotato.github.io/feed.xml"></outline>
+		<outline type="rss" title="出遊的土豆" xmlUrl="https://thewanderingpotato.github.io/feed.xml"></outline>
 		<outline type="rss" title="小炒肉" xmlUrl="https://jicki.cn/index.xml"></outline>
 		<outline type="rss" title="桑河一榆" xmlUrl="https://justpic.org/index.xml"></outline>
 		<outline type="rss" title="Tinyfool" xmlUrl="https://codechina.org/feed/"></outline>
@@ -259,7 +259,7 @@
 		<outline type="rss" title="不点语书" xmlUrl="https://yjalifebook.com/feed/"></outline>
 		<outline type="rss" title="zu1k" xmlUrl="https://zu1k.com/rss.xml"></outline>
 		<outline type="rss" title="文艺数学君" xmlUrl="https://mathpretty.com/feed/"></outline>
-		<outline type="rss" title="luozhiyun`s Blog 我的技术分享" xmlUrl="https://www.luozhiyun.com/feed"></outline>
+		<outline type="rss" title="Luozhiyun`s Blog" xmlUrl="https://www.luozhiyun.com/feed"></outline>
 		<outline type="rss" title="maxOS" xmlUrl="https://maxoxo.me/rss/"></outline>
 		<outline type="rss" title="Yuko's Blog" xmlUrl="https://yuukoamamiya.github.io/index.xml"></outline>
 		<outline type="rss" title="渚碧" xmlUrl="https://jubeny.com/feed.xml"></outline>
@@ -315,7 +315,7 @@
 		<outline type="rss" title="思考问题的熊" xmlUrl="https://kaopubear.top/blog/atom.xml"></outline>
 		<outline type="rss" title="高原石博客" xmlUrl="https://www.gaoyuanshi.com/?feed=rss2"></outline>
 		<outline type="rss" title="Frank's Weblog" xmlUrl="https://nyan.im/feed"></outline>
-		<outline type="rss" title="福强说 一个架构士的思考与沉淀" xmlUrl="https://afoo.me/feeds.xml"></outline>
+		<outline type="rss" title="福强说" xmlUrl="https://afoo.me/feeds.xml"></outline>
 		<outline type="rss" title="祈雨的博客" xmlUrl="https://wakzz.cn/atom.xml"></outline>
 		<outline type="rss" title="刘荣星的博客" xmlUrl="https://www.liurongxing.com/feed"></outline>
 		<outline type="rss" title="Phuker's Blog" xmlUrl="https://phuker.github.io/feeds/all.atom.xml"></outline>
@@ -411,7 +411,7 @@
 		<outline type="rss" title="竹林里有冰的博客" xmlUrl="https://zhul.in/rss.xml"></outline>
 		<outline type="rss" title="Huiliu" xmlUrl="https://fucktheworld.top/atom.xml"></outline>
 		<outline type="rss" title="yiyun's Blog" xmlUrl="https://moeci.com/atom.xml"></outline>
-		<outline type="rss" title="EE Archeology 电子考古学" xmlUrl="http://7400.me/atom.xml"></outline>
+		<outline type="rss" title="EE Archeology" xmlUrl="http://7400.me/atom.xml"></outline>
 		<outline type="rss" title="赫尔米娜及其他" xmlUrl="https://hermine.in/atom.xml"></outline>
 		<outline type="rss" title="乔克叔叔的床边故事" xmlUrl="https://lifeodyssey.github.io/atom.xml"></outline>
 		<outline type="rss" title="印记" xmlUrl="https://yinji.org/feed"></outline>
@@ -436,10 +436,9 @@
 		<outline type="rss" title="Shadow Walker 松烟阁" xmlUrl="https://www.edony.ink/rss/"></outline>
 		<outline type="rss" title="SpaceTime Blog" xmlUrl="https://blog.spacetimee.xyz/atom.xml"></outline>
 		<outline type="rss" title="ZkeqのCoding 日志" xmlUrl="https://icodeq.com/feed.xml"></outline>
-		<outline type="rss" title="Amicoyuan 的高性能计算世界" xmlUrl="https://my-rssh-gwb5d33jd-amicoyuan.vercel.app/hexo/fluid/xingyuanjie.top"></outline>
 		<outline type="rss" title="Measure Zero" xmlUrl="https://shiina18.github.io/atom.xml"></outline>
 		<outline type="rss" title="openSUSE 中文社区" xmlUrl="https://suse.org.cn/feed.xml"></outline>
-		<outline type="rss" title="Peacalm Notes - 双全的网站" xmlUrl="https://lishuangquan.cn/index.xml"></outline>
+		<outline type="rss" title="Peacalm Notes" xmlUrl="https://lishuangquan.cn/index.xml"></outline>
 		<outline type="rss" title="icodex" xmlUrl="https://icodex.me/atom.xml"></outline>
 		<outline type="rss" title="Rei's Blog" xmlUrl="https://rei.ac/index.xml"></outline>
 		<outline type="rss" title="Peijie's Wiki" xmlUrl="https://liupj.top/atom.xml"></outline>
@@ -549,13 +548,12 @@
 		<outline type="rss" title="zhaolife Blog" xmlUrl="https://zhaolife.com/atom.xml"></outline>
 		<outline type="rss" title="Fernweh" xmlUrl="https://blog.wohin.me/index.xml"></outline>
 		<outline type="rss" title="杜老师说" xmlUrl="https://dusays.com/atom.xml"></outline>
-		<outline type="rss" title="世界观察日记" xmlUrl="https://fiftysixtimes7.github.io/MyWorldObservationJournal/feeds/all.atom.xml"></outline>
 		<outline type="rss" title="plus studio" xmlUrl="https://studyinglover.com/atom.xml"></outline>
 		<outline type="rss" title="Wayne 的技术博客" xmlUrl="https://blog.michealwayne.cn/atom.xml"></outline>
 		<outline type="rss" title="蒲小花的博客" xmlUrl="https://www.jackpu.com/rss/"></outline>
 		<outline type="rss" title="ccagml 的博客" xmlUrl="http://www.ccagml.com/?feed=rss2"></outline>
 		<outline type="rss" title="泠泫凝的异次元空间" xmlUrl="https://lxnchan.cn/atom.xml"></outline>
-		<outline type="rss" title="Colorful - 一枚数字艺术家的自留地" xmlUrl="https://xiaoa.name/feed.xml"></outline>
+		<outline type="rss" title="Colorful" xmlUrl="https://xiaoa.name/feed.xml"></outline>
 		<outline type="rss" title="Sekyoro 的博客小屋" xmlUrl="https://www.sekyoro.top/atom.xml"></outline>
 		<outline type="rss" title="柴郡猫" xmlUrl="https://www.cheshirex.com/feed"></outline>
 		<outline type="rss" title="LearnData 开源笔记" xmlUrl="https://newzone.top/rss.xml"></outline>
@@ -692,7 +690,7 @@
 		<outline type="rss" title="the5fire 的技术博客" xmlUrl="http://www.the5fire.com/rss"></outline>
 		<outline type="rss" title="Debug 客栈" xmlUrl="https://blog.debuginn.com/index.xml"></outline>
 		<outline type="rss" title="张戈博客" xmlUrl="https://zhang.ge/feed"></outline>
-		<outline type="rss" title="ChrAlpha 的幻想乡（博客）" xmlUrl="https://blog.ichr.me/atom.xml"></outline>
+		<outline type="rss" title="ChrAlpha 的幻想乡" xmlUrl="https://blog.ichr.me/atom.xml"></outline>
 		<outline type="rss" title="褪墨・时间管理" xmlUrl="https://www.mifengtd.cn/feed.xml"></outline>
 		<outline type="rss" title="Halfrost's Field" xmlUrl="http://halfrost.com/rss/"></outline>
 		<outline type="rss" title="木遥的窗子" xmlUrl="https://blog.farmostwood.net/feed"></outline>
@@ -716,7 +714,7 @@
 		<outline type="rss" title="爱里瓜" xmlUrl="https://www.eriqua.com/index.php/feed"></outline>
 		<outline type="rss" title="步步走前端" xmlUrl="https://bubuzou.com/atom.xml"></outline>
 		<outline type="rss" title="Ťhinking Null" xmlUrl="https://awsl.blog/feed"></outline>
-		<outline type="rss" title="程沛权 - 养了三只猫" xmlUrl="https://chengpeiquan.com/feed/"></outline>
+		<outline type="rss" title="程沛权" xmlUrl="https://chengpeiquan.com/feed/"></outline>
 		<outline type="rss" title="Richie 的时光机" xmlUrl="https://www.riichiie.net/feed/"></outline>
 		<outline type="rss" title="如鱼饮水" xmlUrl="https://wangjiezhe.com/atom.xml"></outline>
 		<outline type="rss" title="lowinli's blog" xmlUrl="https://lowin.li/atom.xml"></outline>
@@ -745,14 +743,13 @@
 		<outline type="rss" title="静风说" xmlUrl="http://www.jfsay.com/feed"></outline>
 		<outline type="rss" title="TrumanDu 博客" xmlUrl="http://blog.trumandu.top/atom.xml"></outline>
 		<outline type="rss" title="孟坤博客" xmlUrl="https://mkblog.cn/feed/"></outline>
-		<outline type="rss" title="YuxiangWang_0525 的博客" xmlUrl="https://blog.yuxiangwang0525.com/index.php/feed/"></outline>
 		<outline type="rss" title="Long Luo's Life Notes" xmlUrl="https://www.longluo.me/atom.xml"></outline>
 		<outline type="rss" title="xxxx 的个人博客" xmlUrl="https://www.windsong.top/atom.xml"></outline>
 		<outline type="rss" title="Dejavu's Blog" xmlUrl="https://blog.dejavu.moe/index.xml"></outline>
 		<outline type="rss" title="aikenh" xmlUrl="https://aikenh.cn/index.xml"></outline>
 		<outline type="rss" title="碎言博客" xmlUrl="https://suiyan.cc/rss.xml"></outline>
 		<outline type="rss" title="任霏博客" xmlUrl="https://blog.renfei.net/rss.xml"></outline>
-		<outline type="rss" title="Shuibaco • 水八口" xmlUrl="https://shuiba.co/feed"></outline>
+		<outline type="rss" title="Shuibaco" xmlUrl="https://shuiba.co/feed"></outline>
 		<outline type="rss" title="SRE 运维博客" xmlUrl="https://www.cnsre.cn/index.xml"></outline>
 		<outline type="rss" title="风萧古道" xmlUrl="https://windypath.com/rss.xml"></outline>
 		<outline type="rss" title="饭喵" xmlUrl="https://blog.fanmiao.site/feed"></outline>
@@ -859,7 +856,7 @@
 		<outline type="rss" title="书远见" xmlUrl="https://bookvision7.com/feed.xml"></outline>
 		<outline type="rss" title="solaireh3" xmlUrl="https://Ashlord.com/feed.xml"></outline>
 		<outline type="rss" title="酥米的小站" xmlUrl="https://www.sumi233.top/rss.xml"></outline>
-		<outline type="rss" title="謝懿 Shine©的 AI 博客" xmlUrl="https://xieyi.org/rss.xml"></outline>
+		<outline type="rss" title="謝懿 Shine" xmlUrl="https://xieyi.org/rss.xml"></outline>
 		<outline type="rss" title="Fgaoxing 的博客" xmlUrl="https://www.yt-blog.top/atom.xml"></outline>
 		<outline type="rss" title="yCENzh's Blog" xmlUrl="https://fuwari.oh1.top/rss.xml"></outline>
 		<outline type="rss" title="手里有只毛毛虫" xmlUrl="https://www.krjojo.com/feed"></outline>
