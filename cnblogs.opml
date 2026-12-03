@@ -2,6 +2,9 @@
 <opml version="1.0">
 <head><title>中文博客</title></head>
 	<body>
+		<outline type="rss" title="袁朝发" xmlUrl="https://yuanchaofa.com/rss.xml"></outline>
+		<outline type="rss" title="Stay SaaSy" xmlUrl="https://staysaasy.com/feed.xml"></outline>
+		<outline type="rss" title="Jimmy Song" xmlUrl="https://jimmysong.io/zh/blog/index.xml"></outline>
 		<outline type="rss" title="Liam's Notes" xmlUrl="https://blog.naaln.com/atom.xml"></outline>
         <outline type="rss" title="Yu 的赛博工位" xmlUrl="https://yudesk.dev/blog/rss.xml"></outline>
 		<outline type="rss" title="Tevin Zhang" xmlUrl="https://tevinzhang.com/zh/feed.xml"></outline>
